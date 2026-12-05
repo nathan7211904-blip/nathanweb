@@ -1,0 +1,205 @@
+video{
+    width: 1370px;
+    margin-left: -20px;
+  
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+   
+    
+    
+}
+
+.login-container {
+    display: flex;
+    width: 850px;
+    min-height: 520px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+    margin-left: 250PX;
+    margin-top: -700PX  ;
+    border: solid crimson;
+    
+}
+
+.login-image {
+    width: 45%;
+    background: linear-gradient(
+        rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)
+    ),
+    url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900");
+
+    background-size: cover;
+    background-position: center;
+    color: rgb(8, 236, 187);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 35px;
+    border-radius: 10PX;
+}
+
+.login-image h1 {
+    color: #ffb347;
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+.login-image h2 {
+    font-size: 30px;
+    line-height: 1.4;
+}
+
+.login-image p {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+.login-form {
+    width: 55%;
+    padding: 55px 40px;
+}
+
+.login-form h2 {
+    font-size: 28px;
+    color: #25e90b;
+}
+
+.subtitle {
+    color: rgb(10, 245, 30);
+    margin: 10px 0 30px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #f5e400;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #39ff11;
+    border-radius: 6px;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #ff7b00;
+}
+
+.password-box {
+    position: relative;
+}
+
+.password-box span {
+    position: absolute;
+    right: 12px;
+    top: 13px;
+    color: #ff7b00;
+    cursor: pointer;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.options a,
+.signup a {
+    color: #ff7b00;
+    text-decoration: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #ff7b00;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e66d00;
+}
+
+.signup {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+#message {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .login-container {
+        width: 90%;
+    }
+
+    .login-image {
+        display: none;
+    }
+
+    .login-form {
+        width: 100%;
+        padding: 40px 25px;
+    }
+}
+video{
+    width: 1500px;
+    margin-top: -800PX;
+    
+}
+
+body{
+    height: 1500PX;
+}
+  
+.menu{
+    margin-left: 100px;
+   display: flex; 
+   gap: 240px;
+   margin-top:-600px;
+   text-decoration: none;
+   
+}
+
+.menu div a{
+    text-decoration: none;
+    color: ghostwhite;
+}
+
+
+section img{
+    height: 100px;
+}

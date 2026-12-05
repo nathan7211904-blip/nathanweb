@@ -1,0 +1,41 @@
+body{
+
+   height: 2000px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2CqMWGNKHKUVo9YwSEBVzNTr44BNz2lGMJPDO6ny_nu-wW-ViUE3tKmmA&s=10);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    position: sticky;
+}   
+
+
+.boc{
+    margin-left: 500px;
+    background-color: rgb(7, 227, 235);
+    border-radius: 5px;
+    box-shadow: 20px 30px 80px ;
+    width: 190px;
+    height: 100px;
+    margin-top: 300px;
+    margin-left: 570px;
+
+}
+input{
+    background-color: brown;
+    border-radius: 8px;
+    margin-top: 10px;
+  position: relative;
+  left: 8px;
+
+}
+button{
+    margin-left: 60px;
+    color: rgb(11, 126, 226);
+}
+
+#res{
+     margin-left: 500px;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     font-size: xx-large;
+     font-weight: bolder;
+     color: chartreuse;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="mark">
+        <img src="D:\NATHAN\images11.png" alt="" style="height: 500px;">
+    </div>
+    <div class="border">
+        <label class="name">USERNAME</label><br>
+        <input type="text" name="" id="name"> <br>
+
+        <label class="gmail0">GMAIL</label>
+        <input type="gmail" name="" id="gmail"> <br>
+
+        <label class="password1">PASSWORD</label>
+        <input type="password" name="" id="password"> <br>
+
+        <label class="cpassword"> CONFORMPASSWORD</label>
+        <input type="password" name="" id="cpass"> <br>
+
+
+
+        <button onclick=data()>LOGIN</button>
+
+
+    </div>
+
+
+    <div id="result"></div>
+
+    <script>
+        function data() {
+            let name = document.getElementById("name").value
+            let gmail = document.getElementById("gmail").value
+            let pass = document.getElementById("password").value
+            let cpass = document.getElementById("cpass").value
+            let res = document.getElementById('result')
+
+            const uname = "nathapriyan"
+            const gmail1 = "nn7211904@gmail.com"
+            const pass1 = "nathannathan007"
+            const pass2 = "nathannathan007"
+            if (name == uname && gmail == gmail1 && pass == pass1 && cpass == pass2) {
+                res.textContent = "LOGIN SUCESSFULLY"
+                res.style.color = "green"
+            }
+
+            else {
+                res.textContent = "LOGIN UNSUCESSFULLY!!!"
+                res.style.color = "red"
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="new.css">
+</head>
+<body>
+    <div>
+        <input type="text" name="yamaha" id="bikes">
+        <button onclick="data()">show</button>
+
+        <div id="result">
+
+            
+        </div>
+    </div>
+
+    <div >
+        <ul id="showbikes">
+            <li>r15 v1</li>
+            <li>r15 v2</li>
+            <li>r15 v3</li>
+            <li>r15 v4</li>
+        </ul>
+    </div>
+
+    <script>
+        function data(){
+            let bik=document.getElementById("bikes")
+            let show =document.getElementById("showbikes")
+
+            if(bik.value=="yamaha"){
+                show.style.display="block"
+
+            }
+
+            else{
+                show.style.display="none"
+            }
+        }
+    </script>
+
+
+    
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>front end</title>
+    <link rel="stylesheet" href="front.css">
+</head>
+
+ <div class="function">
+        <input type="text" name="fortuner" id="cars">
+
+        <button onclick="data()">show</button>
+
+        <div id="result">
+
+        </div>
+
+    </div>
+     <img src="https://cdn.dribbble.com/userupload/13548406/file/original-73cd63aaf3f09f9bd3f11f492a6b0d0c.png?resize=1024x1024&vertical=center" style="width: 1350px; height: 1000px;"></img>
+     <div class="menu">
+        <p>HOME</p>
+        <p>SCHOOL GIRL</p>
+        <p>GENTLE MAN</p>
+     </div>
+<body>
+    <section>
+        <div class="img">
+        <img src="D:\NATHAN\download (2).png" style="height: 400px;"></img>
+        </div>
+
+        <div class="img2">
+            <img src="D:\NATHAN\download (3).png"></img>
+        </div>
+        <div class="img3">
+            <img src="https://www.glassesindia.com/cdn/shop/products/19.jpg?v=1634279712" style="height: 400px;"></img>
+        </div>
+        <hr>
+    </section>
+
+   
+        
+
+    <script>
+        function data() {
+            let cars = document.getElementById("cars")
+
+            let inn=document.getElementById("toyota")
+            let suz=document.getElementById("suzuki")
+           
+
+
+            if (cars.value == "toyota") {
+                inn.style.display = "block";
+                suz.style.display="none"
+
+  
+            }
+                
+            else if(cars.value=="suzuki")
+            {
+                 inn.style.display = "none";
+                suz.style.display="block"
+            }
+
+            else{
+                inn.style.display = "none";
+                suz.style.display="none"
+
+                
+
+            }
+        }
+
+    </script>
+
+   
+    
+</body>
+</html>

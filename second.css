@@ -1,0 +1,812 @@
+/* ==============================
+   FOODIE - 3D PREMIUM CSS
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #100d0b;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND */
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 450px;
+    height: 450px;
+    top: 10%;
+    left: -180px;
+    background: #ff6b00;
+    filter: blur(180px);
+    opacity: 0.18;
+    z-index: -1;
+    animation: glowMove 8s infinite alternate;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    right: -150px;
+    bottom: 0;
+    background: #ff9d00;
+    filter: blur(180px);
+    opacity: 0.12;
+    z-index: -1;
+    animation: glowMove 10s infinite alternate-reverse;
+}
+
+@keyframes glowMove {
+    from {
+        transform: translateY(-40px);
+    }
+
+    to {
+        transform: translateY(80px);
+    }
+}
+
+/* NAVBAR */
+
+header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(16, 13, 11, 0.88);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(255, 145, 0, 0.2);
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    padding: 20px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 800;
+    color: white;
+}
+
+.logo span {
+    color: #ff7900;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff7900;
+    text-shadow: 0 0 15px #ff7900;
+}
+
+.nav-btn,
+.main-btn {
+    display: inline-block;
+    padding: 13px 27px;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    background: linear-gradient(135deg, #ff9d00, #ff5100);
+    box-shadow: 0 5px 25px rgba(255, 100, 0, 0.35);
+    transition: 0.4s;
+}
+
+.nav-btn:hover,
+.main-btn:hover {
+    transform: translateY(-5px) scale(1.06);
+    box-shadow: 0 12px 35px rgba(255, 100, 0, 0.6);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 620px;
+    max-width: 1250px;
+    margin: auto;
+    padding: 80px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    perspective: 1200px;
+}
+
+.hero-content {
+    flex: 1;
+    animation: slideLeft 1s ease both;
+}
+
+.hero-content h4 {
+    color: #ff8500;
+    font-size: 18px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    font-size: clamp(40px, 5vw, 68px);
+    line-height: 1.15;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+    color: #ff7900;
+    text-shadow: 0 0 25px rgba(255, 121, 0, 0.5);
+}
+
+.hero-content p {
+    max-width: 520px;
+    color: #bcb5af;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    animation: floatFood 4s ease-in-out infinite;
+    transform-style: preserve-3d;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 480px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid rgba(255, 135, 0, 0.25);
+    box-shadow:
+        0 0 35px rgba(255, 111, 0, 0.35),
+        0 25px 70px rgba(0, 0, 0, 0.7);
+    transition: 0.6s;
+}
+
+.hero-image img:hover {
+    transform: rotateY(15deg) rotateX(8deg) scale(1.06);
+}
+
+@keyframes floatFood {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(-3deg);
+    }
+
+    50% {
+        transform: translateY(-22px) rotate(3deg);
+    }
+}
+
+@keyframes slideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* MENU SECTION */
+
+.menu {
+    padding: 80px 35px;
+    text-align: center;
+}
+
+.menu>h4 {
+    color: #ff8500;
+    font-size: 17px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.menu>h2 {
+    font-size: 42px;
+    margin-bottom: 50px;
+}
+
+.menu>h2 span {
+    color: #ff7900;
+}
+
+/* ALL FOOD ROWS */
+
+.food-container,
+.secondsection,
+.thirdsection,
+.fourthsection,
+.fithsection,
+.sixthsection,
+.seventhsection,
+.eightsection,
+.ninthsection,
+.tenthsection,
+.leventhsection {
+    max-width: 1250px;
+    margin: 0 auto 35px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    perspective: 1200px;
+}
+
+/* FOOD CARD */
+
+.food-card {
+    position: relative;
+    padding: 20px;
+    background: linear-gradient(145deg,
+            rgba(50, 39, 31, 0.95),
+            rgba(24, 19, 16, 0.95));
+    border: 1px solid rgba(255, 132, 0, 0.2);
+    border-radius: 22px;
+    overflow: hidden;
+    transform-style: preserve-3d;
+    transition: transform 0.5s, box-shadow 0.5s, border 0.5s;
+    animation: cardAppear 0.8s ease both;
+}
+
+.food-card::before {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    top: -100px;
+    right: -100px;
+    background: #ff7900;
+    filter: blur(80px);
+    opacity: 0.2;
+    transition: 0.5s;
+}
+
+.food-card:hover {
+    transform: translateY(-15px) rotateX(5deg) rotateY(-5deg) scale(1.03);
+    border-color: #ff8500;
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.5),
+        0 0 25px rgba(255, 112, 0, 0.25);
+}
+
+.food-card:hover::before {
+    opacity: 0.6;
+}
+
+.food-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.6s;
+    transform: translateZ(20px);
+}
+
+.food-card:hover img {
+    transform: translateZ(35px) scale(1.06) rotate(-2deg);
+}
+
+.food-card h3 {
+    font-size: 20px;
+    margin: 18px 0 10px;
+    color: #fff;
+    position: relative;
+}
+
+.food-card p {
+    color: #bcb5af;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 45px;
+    position: relative;
+}
+
+.food-card h4 {
+    color: #ff9a00;
+    font-size: 22px;
+    margin: 15px 0;
+    position: relative;
+}
+
+.food-card a {
+    display: inline-block;
+    padding: 11px 22px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #ff9d00, #ff5100);
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.4s;
+    position: relative;
+}
+
+.food-card a:hover {
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 8px 25px rgba(255, 100, 0, 0.5);
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(35px) rotateX(-10deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) rotateX(0);
+    }
+}
+
+/* ABOUT SECTION */
+
+.about {
+    max-width: 1250px;
+    margin: 70px auto;
+    padding: 60px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    perspective: 1000px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 25px;
+    border: 2px solid rgba(255, 132, 0, 0.4);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+}
+
+.about-image img:hover {
+    transform: rotateY(-8deg) scale(1.04);
+    box-shadow: 0 0 35px rgba(255, 121, 0, 0.35);
+}
+
+/* SELECTION */
+
+::selection {
+    background: #ff7900;
+    color: white;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: #100d0b;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(#ff9d00, #ff5100);
+    border-radius: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+
+    .food-container,
+    .secondsection,
+    .thirdsection,
+    .fourthsection,
+    .fithsection,
+    .sixthsection,
+    .seventhsection,
+    .eightsection,
+    .ninthsection,
+    .tenthsection,
+    .leventhsection {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    .hero {
+        padding: 55px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 39px;
+    }
+
+    .hero-image img {
+        max-width: 300px;
+    }
+
+    .menu {
+        padding: 55px 15px;
+    }
+
+    .menu>h2 {
+        font-size: 32px;
+    }
+
+    .food-container,
+    .secondsection,
+    .thirdsection,
+    .fourthsection,
+    .fithsection,
+    .sixthsection,
+    .seventhsection,
+    .eightsection,
+    .ninthsection,
+    .tenthsection,
+    .leventhsection {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .food-card img {
+        height: 220px;
+    }
+
+    .about {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+}
+
+/* REDUCE MOTION FOR ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+
+
+/* PREMIUM 3D BUTTON ANIMATION */
+
+.nav-btn,
+.main-btn,
+.food-card a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    overflow: hidden;
+    isolation: isolate;
+
+    padding: 14px 28px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 40px;
+
+    background: linear-gradient(135deg,
+            #ffb000,
+            #ff6500,
+            #ed3900);
+
+    color: white;
+    text-decoration: none;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+
+    box-shadow:
+        0 7px 0 #9c3500,
+        0 12px 25px rgba(255, 90, 0, 0.35);
+
+    transform: translateY(0);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        filter 0.25s ease;
+}
+
+/* SHINING LIGHT EFFECT */
+
+.nav-btn::before,
+.main-btn::before,
+.food-card a::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -100%;
+    width: 50%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.4);
+    transform: rotate(25deg);
+    transition: left 0.6s ease;
+    z-index: -1;
+}
+
+.nav-btn:hover::before,
+.main-btn:hover::before,
+.food-card a:hover::before {
+    left: 150%;
+}
+
+/* HOVER 3D EFFECT */
+
+.nav-btn:hover,
+.main-btn:hover,
+.food-card a:hover {
+    transform: translateY(-7px) scale(1.06);
+    box-shadow:
+        0 12px 0 #9c3500,
+        0 20px 35px rgba(255, 90, 0, 0.55);
+    filter: brightness(1.15);
+}
+
+/* CLICK PRESS EFFECT */
+
+.nav-btn:active,
+.main-btn:active,
+.food-card a:active {
+    transform: translateY(5px) scale(0.94);
+    box-shadow:
+        0 2px 0 #9c3500,
+        0 5px 12px rgba(255, 90, 0, 0.3);
+}
+
+/* CLICK RIPPLE */
+
+.button-ripple {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.65);
+    transform: scale(0);
+    pointer-events: none;
+    animation: rippleEffect 0.55s ease-out forwards;
+}
+
+@keyframes rippleEffect {
+    to {
+        transform: scale(18);
+        opacity: 0;
+    }
+}
+
+/* PAGE OPEN ANIMATION */
+
+body {
+    animation: pageOpen 0.7s ease both;
+}
+
+@keyframes pageOpen {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+
+/* FOOD RATINGS */
+
+.rating {
+    color: #ffb000 !important;
+    font-size: 14px !important;
+    font-weight: bold;
+    margin: 10px 0 !important;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    max-width: 1250px;
+    margin: 80px auto;
+    padding: 50px 35px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-image,
+.about-content {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 25px;
+    transition: 0.5s;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+
+.about-image img:hover {
+    transform: perspective(900px) rotateY(-8deg) scale(1.04);
+}
+
+.about-content h4,
+.contact h4 {
+    color: #ff8500;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.about-content h2,
+.contact h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.about-content h2 span,
+.contact h2 span {
+    color: #ff7900;
+}
+
+.about-content p {
+    color: #c5bdb6;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    padding: 80px 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.contact>p {
+    color: #bbb;
+    margin-bottom: 30px;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    border-radius: 22px;
+    background: rgba(50, 39, 31, 0.8);
+    border: 1px solid rgba(255, 130, 0, 0.3);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    transition: 0.4s;
+}
+
+.contact-form:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(255, 100, 0, 0.15);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid rgba(255, 140, 0, 0.3);
+    border-radius: 12px;
+    outline: none;
+    background: #17120f;
+    color: white;
+    font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ff7900;
+    box-shadow: 0 0 15px rgba(255, 120, 0, 0.2);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    cursor: pointer;
+    align-self: center;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 35px 15px;
+    text-align: center;
+    background: #090706;
+    border-top: 1px solid rgba(255, 130, 0, 0.2);
+}
+
+.footer p {
+    color: #aaa;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* MOBILE */
+
+@media(max-width: 700px) {
+    .about {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+
+    .about-content h2,
+    .contact h2 {
+        font-size: 30px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+}

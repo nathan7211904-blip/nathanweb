@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="function">
+        <input type="text" name="fortuner" id="cars">
+
+        <button onclick="data()">show</button>
+
+        <div id="result">
+
+        </div>
+
+    </div>
+
+
+    <div id="showcars">
+        <ul id="innova">
+
+            <li>qualis</li>
+            <li>fortuner</li>
+            <li>landcrusier</li>
+            <li>htrider</li>
+            <li>crysta</li>
+        </ul>
+        <ul id="suzuki">
+            <li>swift</li>
+            <li>breeza</li>
+            <li>hyndai</li>
+            <li>verna</li>
+            <li>honda city</li>
+        </ul>
+        <ul id="hyundai">
+
+            <ul>creta</ul>
+            <ul>alcazzer</ul>
+            <ul>zentoo</ul>
+            <ul>venue</ul>
+
+        </ul>
+        
+    </div>
+        
+
+    <script>
+        function data() {
+            let cars = document.getElementById("cars")
+            let res= document.getElementById("result")
+            let inn=document.getElementById("innova")
+            let suz=document.getElementById("suzuki")
+            let hyn=document.getElementById("hyundai")
+           
+
+
+            if (cars.value == "innova") {
+                inn.style.display = "block";
+                suz.style.display="none"
+                hyn.style.display="none"
+                res.textContent="you entered innova"
+                 res.style.backgroundColor="green"
+               
+  
+            }
+                
+            else if(cars.value=="suzuki")
+            {
+                 inn.style.display = "none";
+                suz.style.display="block"
+                hyn.style.display="none"
+                res.textContent="you entered suzuki"
+                res.style.backgroundColor="green"
+            }
+
+            else if(cars.value=="hyundai"){
+                 inn.style.display = "none";
+                suz.style.display="none"
+                hyn.style.display="block"
+                res.textContent="you entered hyundai"
+                res.style.backgroundColor="green"
+            }
+
+            else{
+                inn.style.display = "none";
+                suz.style.display="none"
+                hyn.style.display="none"
+                res.textContent="sorry you not matched"
+                 res.style.color="black"
+                 res.style.backgroundColor="red"
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>

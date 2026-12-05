@@ -1,0 +1,35 @@
+.name {
+    text-align: center;
+    background-color: rosybrown;
+    font-size: xx-large;
+    width: 500PXpx;
+    box-shadow: 10PX 30PX 40PX;
+    animation: bounce 4s infinite;
+
+
+}
+
+@keyframes bounce {
+    0% {
+        background-color: brown;
+    }
+
+
+    50%{
+        background-color: greenyellow;
+        transform: translateY(100px );
+
+    }
+
+    75%{
+        background-color: chartreuse;
+        transform: translateY(200px);
+    }
+
+
+    100% {
+        background-color:darkorange;
+        transform: translateY(0px);
+
+    }
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input type="text" id="txt" placeholder="typesomething">
+
+
+    <p id="result">
+
+          OUTPUT APPERS HERE
+    </p>
+      <script>
+        let box=document.getElementById("txt");
+        let result=document.getElementById("result");
+
+
+        //input event
+
+        box.addeventlistener("input",
+        function(){
+
+            result.innerText="Typing:"+ box.value ; 
+        
+        });
+
+        //mouse over event
+
+        box.addeventlistener("mouseover",
+         function(){
+                result.innerText="mouse over the best box";
+         })
+        
+
+         //key down event
+        box.addeventlistener("keydown",
+
+         function(event){
+                result.innerText="key pressed";+event.key;
+         });
+        
+        
+       
+      </script> 
+
+</body>
+</html>

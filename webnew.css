@@ -1,0 +1,25 @@
+img{
+    /* margin-top: -100px; */
+    /* margin-left: 10px; */
+}
+   
+
+.all{
+    background-color: rgb(98, 202, 206);
+   
+}
+
+.all :hover{
+    box-shadow: 10px 40px 80px;
+      transition: all 3s;
+    
+   
+}
+
+.all{
+    transform: scale(1);
+}
+
+
+
+

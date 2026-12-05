@@ -1,0 +1,163 @@
+.allname{
+ display: flex;
+ flex-wrap: wrap;
+ gap: 10px;
+}
+
+.zoom{
+    width: 190px;
+   overflow: hidden;
+}
+.number1{
+    background-color: rgb(20, 16, 223);
+    width:130px;
+    padding: 20PX;
+    font-size: xx-large;
+    text-align:center;
+
+     transition: all 2s;
+}
+
+
+
+
+
+.number1:hover{
+    transform: scale(1.5);
+
+}
+
+
+
+
+.number2{
+    background-color: rgb(11, 230, 40);
+    width:130PX;
+    padding: 20PX;
+    font-size: xx-large;
+    text-align:center;
+    transition:all 2s;
+}
+
+.number2:hover{
+    background-color: crimson;
+}
+
+.number3{
+    background-color: rgb(250, 4, 4);
+    width:130PX;
+    padding: 20PX;
+    font-size: xx-large;
+    text-align:center;
+    transition: all 2s;
+}
+
+.number3:hover{
+    transform: rotate(1050deg);
+    background-color: green;
+}
+.number4{
+    background-color: rgb(103, 90, 223);
+    width:130PX;
+    padding: 20PX;
+    font-size: xx-large;
+    text-align:center;
+    transition: all 1s;
+}
+
+.number4:hover{
+    border-radius: 50%;
+     transform: rotate(20deg);
+    background-color: green;
+}
+.number5{
+    background-color: rgb(105, 255, 173);
+    width:130PX;
+    padding: 20PX;
+    font-size: xx-large;
+    text-align:center;
+    transition:height 2s;
+    
+}
+.number5:hover{
+
+  height :500px ;
+    
+}
+.number6{
+    background-color: hotpink;
+    width:130PX;
+    padding: 20PX;
+    font-size: xx-large;
+    text-align:center;
+    transition: width 2s;
+}
+
+.number6:hover{
+    width: 200px;
+    background-color: blueviolet;
+}
+.number7{
+    background-color: hotpink;
+    width:130PX;
+    padding: 20PX;
+    font-size: xx-large;
+    text-align:center;
+  transition: 1s ease-in-out;
+}
+
+.number7:hover{
+    width: 190px;
+    background-color: chartreuse;
+}
+
+.number8{
+    background-color: hotpink;
+    width:120PX;
+    padding: 20PX;
+    font-size: xx-large;
+    text-align:center;
+}
+
+.img{
+    
+  
+     overflow: hidden;
+     width: 200px;
+     height: 200px;
+     margin-left: 500px;
+}
+
+.img img{
+    transition: all 2s;
+}
+
+.img img:hover{
+   transform: scale(2.1);
+}
+
+
+.letter{
+    font-size: xx-large;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    transition: all 2s;
+}
+
+.letter:hover{
+    letter-spacing:10px;
+    color: darkgreen;
+}
+
+.button{
+    background-color: dodgerblue;
+    font-size: xx-large;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   height: 50px;
+   transition: all 1s;
+}
+
+.button:hover{
+   transform: scale(1.1);
+   background-color: darkgoldenrod;
+}

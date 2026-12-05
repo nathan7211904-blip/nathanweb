@@ -1,0 +1,27 @@
+.click{
+    color: brown;
+    background-color:yellow;
+    width:105px;
+    
+}
+
+.op{
+    position: relative;
+    
+    display: none;
+}
+.click:hover{
+    background-color: blue;
+
+}
+
+.for{
+    width: 400px;
+    /* background-color: chocolate;   */
+    position: relative;
+    left: 600px;
+}
+
+.for:hover .op{
+ display: block;
+}

@@ -1,0 +1,10 @@
+.img{
+   
+}
+
+.all{
+    display: flex;
+}
+.gap{
+    gap: 50px;
+}

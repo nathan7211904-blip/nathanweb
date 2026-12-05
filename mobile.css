@@ -1,0 +1,114 @@
+.title{
+     background-color:rgb(221, 17, 17);
+     border-radius:20px;
+     border:10px solid blanchedalmond;
+     box-shadow:10px 30px 40px ;   
+}
+.titlename{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: xx-large;
+    margin-left:500px;
+    font-weight:bold;  
+}
+
+.models{
+    font-size: larger;
+    font-weight: 700;
+    margin-top:70px;
+    position:relative;
+    display:flex;
+   gap:300px;
+   margin-left: 40px; 
+}
+.colours{
+    color: blanchedalmond;
+}
+
+.title .colours:hover{
+    color: blue;
+}
+
+.allimages{
+    display: flex;
+    margin-top:99px;
+    align-items: center;
+    margin-left:20px;
+
+}
+
+body{
+    height: 1500px;
+}
+
+.mobiledesign{
+    display: flex;
+}
+
+
+.deatils{
+    display: grid;
+    background-color:rgb(18, 163, 163);
+    width:300px;
+    border-radius:10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+    box-shadow:20px 40px 60px;
+    margin-left:20px;
+}
+
+.deatils2{
+     display: grid;
+    background-color:rgb(18, 163, 163);
+    width:300px;
+    border-radius:10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+    box-shadow:20px 40px 60px;
+    margin-left:60px;
+}
+
+.deatils2{
+     display: grid;
+    background-color:rgb(18, 163, 163);
+    width:300px;
+    border-radius:10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+    box-shadow:20px 40px 60px;
+    margin-left:100px;
+
+}
+
+.deatils3{
+     display: grid;
+    background:linear-gradient(  rgb(143, 228, 15), rgb(22, 7, 7)) ;
+    width:300px;
+    border-radius:10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+    box-shadow:20px 40px 60px;
+    margin-left:80px;
+}
+
+.last{
+  display: flex;
+    gap:200px;
+    margin-left:50px;
+    margin-top:180px;
+    
+}
+
+.page{
+    display: flex;
+    gap: 200px;
+    margin-left:80px;
+   
+}
+
+.body{
+    background:linear-gradient ( cornflowerblue), (red,blue);
+    box-shadow:-10px 40px 40px;
+    border-radius:10px;
+    
+   
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="id.css">
+</head>
+
+<body>
+    <div class="mar">
+        <input type="text" id="txt1" placeholder=""><br>
+        <input type="text" id="txt2" placeholder=""><br>
+        <input type="text" id="txt3" placeholder=""><br>
+        <br>
+        <br>
+        <input type="text" id="txt4" placeholder=""><br>
+        <input type="text" id="txt5" placeholder=""><br>
+        <input type="text" id="txt6" placeholder=""><br>
+
+    </div>
+    <div class="result1">
+        <div id="res"></div><br>
+        <div id="res1"></div><br>
+        <div id="res2"></div>
+        <br>
+        <div id="res3"></div>
+        <div id="res4"></div>
+        <div id="res5"></div>
+    </div>
+
+    <p class="ptag">hello</p>
+    <button class="pbtn">click</button>
+    <button class="pbtn2">click</button>
+
+    <script>
+        let box = document.getElementById("txt1")
+        let txt1 = document.getElementById("txt2")
+        let txt2 = document.getElementById("txt3")
+
+
+
+
+        let box4 = document.getElementById("txt4")
+        let box5 = document.getElementById("txt5")
+        let box6 = document.getElementById("txt6")
+
+
+        let result = document.getElementById("res");
+        let result1 = document.getElementById("res1");
+        let result2 = document.getElementById("res2");
+
+
+        let result4 = document.getElementById("res3");
+        let result5 = document.getElementById("res4");
+        let result6 = document.getElementById("res5");
+
+
+
+        //input event
+
+        box.addEventListener("input", function () {
+            result.textContent = "" + box.value;
+        });
+
+
+
+        txt1.addEventListener("input", function () {
+            result1.textContent = "" + txt1.value;
+        });
+
+
+        txt2.addEventListener("input", function () {
+            result2.textContent = "" + txt2.value;
+        });
+
+
+        box4.addEventListener("input", function () {
+            result4.textContent = "" + box4.value;
+        });
+
+
+        box5.addEventListener("input", function () {
+            result5.textContent = "" + box5.value;
+        });
+
+
+        box6.addEventListener("input", function () {
+            result6.textContent = "" + box6.value;
+        });
+
+    </script>
+
+    <script>
+        let input = document.getElementById("txt4");
+
+        let ptag = document.querySelector(".ptag");
+        const btn = document.querySelector(".pbtn");
+        btn.addEventListener('dblclick', () => {
+            ptag.innerHTML = "hiiiiiii";
+            input.value = "dfsgdfg"
+            ptag.classList.add('show');
+        })
+        const btn2 = document.querySelector(".pbtn2");
+        btn2.addEventListener('click', () => {
+            ptag.innerHTML = "jhghkj";
+            input.value = ""
+            ptag.classList.remove('show');
+        })
+
+    </script>
+
+</body>
+
+</html>

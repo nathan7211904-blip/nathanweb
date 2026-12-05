@@ -1,0 +1,60 @@
+.titlename{
+    position:sticky;
+    top:0px;
+    background: linear-gradient(rgb(10, 221, 10),black);
+    text-align: center;
+    
+    height:150px;
+    border-radius: 20px;
+    border: solid 5px black;
+    width:1330px;
+    
+     
+    
+}
+.logo{
+    margin-top:5px;
+    margin-right: 1200px;
+}
+body{
+     height:2000px;
+}
+.font{
+
+    margin-top: -200px;
+}
+.img1{
+    display: flex;
+    flex-wrap: wrap;
+    grid: template columns 5px; ;
+    
+}
+
+.fourthimage{
+    margin-left: 100px;
+}
+
+.thirdimage{
+    margin-left:-50px;
+}
+
+.eightimage{
+    margin-top: -295px;
+}
+
+.fifthimage{
+    margin-left: -100px;
+}
+
+.name1{
+    margin-top:190px;
+    position: relative;
+    right: 180px;
+    background-color: cornflowerblue;
+    border-radius:10px;
+    border: solid green;
+    box-shadow: 10px 20px 40px;
+
+
+}
+

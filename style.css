@@ -1,0 +1,19 @@
+
+ /* .function{
+       
+            margin-left: 500px;
+ }
+
+ .list{
+    margin-left: 500px;
+ } */
+ 
+    
+#innova,#suzuki,#hyundai{
+   display: none;
+}
+#result{
+  background-color: green;
+  width: 145px;
+  margin-left:500px;
+}

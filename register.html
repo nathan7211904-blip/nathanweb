@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION</title>
+
+    <link rel="stylesheet" href="reg.css">
+</head>
+<body>
+    <div class="home">
+        <div class="show">HOME</div>
+       <div class="show">PROJECT</div>
+        <div class="show">MENU</div>
+
+        
+    </div>
+   
+
+    <div class="box">
+        <label class="">USERNAME</label><br>
+        <input type="name" name="" id="nam" ><br>
+        <label class="">PASSWORD</label><br>
+        <input type="password" name="" id="reg" ><br>
+
+        
+    </div>
+     <button onclick="data()">ENTER</button>
+    <div id="result">
+
+    </div>
+
+
+    <script>
+        function data() {
+            let nam=document.getElementById("nam")
+            let reg=document.getElementById("reg")
+            let res=document.getElementById("result")
+
+            if(nam.value=="nathan" && reg.value=="123456789"){
+              res.textContent="LOGINSUCESSFULLY"
+              res.style.color="green"
+            }
+
+            else{
+                res.textContent="LOGINUNSUCESSFULLY!!!"
+                res.style.color="red"
+
+            }
+        }
+
+
+
+    </script>
+
+    
+</body>
+</html>

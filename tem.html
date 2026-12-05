@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login System</title>
+</head>
+  <link rel="stylesheet" href="tem1.css">
+<body>
+
+  <div class="cube"></div>
+<div class="cube"></div>
+<div class="cube"></div>
+<div class="cube"></div>
+
+<div class="card">
+  <h2>Login Form</h2>
+
+<input type="email" id="email" placeholder="Enter Email"><br>
+<br><br>
+
+<input type="password" id="password" placeholder="Enter Password">
+<br><br>
+
+  <a href="D:\NATHAN\watch.html"> <button> login</button></a>
+<button onclick="logout()">Logout</button>
+
+<p id="message"></p>
+
+<a href="#" onclick="forgotPassword()">Forgot Password?</a>
+
+</div>
+
+
+<script >
+
+// Demo user details
+const user = {
+    email: "admin@gmail.com",
+    password: "123456"
+};
+
+// Login method
+function login() {
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+    let message = document.getElementById("message");
+
+    if (email === "" || password === "") {
+        message.innerHTML = "Please enter email and password";
+        message.style.color = "red";
+    }
+    else if (email === user.email && password === user.password) {
+        message.innerHTML = "Login successful!";
+        message.style.color = "green";
+
+        sessionStorage.setItem("isLoggedIn", "true");
+    }
+    else {
+        message.innerHTML = "Invalid email or password!";
+        message.style.color = "red";
+    }
+}
+
+// Logout method
+function logout() {
+    sessionStorage.removeItem("isLoggedIn");
+
+    document.getElementById("message").innerHTML =
+        "Successfully logged out!";
+}
+
+// Forgot password method
+function forgotPassword() {
+    let email = prompt("Enter your registered email:");
+
+    if (email === null || email.trim() === "") {
+        alert("Please enter your email!");
+    }
+    else if (email === user.email) {
+        alert("Password reset link sent to your email!");
+    }
+    else {
+        alert("Email not registered!");
+    }
+}
+
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - Login</title>
+    <link rel="stylesheet" href="myweb.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+        <div class="login-image">
+            <h1>Foodie</h1>
+            <h2>Delicious Food,<br>Delivered To You!</h2>
+            <p>Order your favourite food anytime, anywhere.</p>
+        </div>
+        <div class="food-bg">
+            <div class="food burger">🍔</div>
+            <div class="food pizza">🍕</div>
+            <div class="food fries">🍟</div>
+            <div class="food donut">🍩</div>
+        </div>
+
+        <div class="login-form">
+
+            <h2>Welcome Back!</h2>
+            <p class="subtitle">Login to your account</p>
+
+            <form id="loginForm">
+
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+
+
+                <div class="input-group">
+                    <label>Password</label>
+                    <div class="password-box">
+                        <input type="password" id="password" placeholder="Enter your password" required>
+                        <span id="togglePassword">Show</span>
+                    </div>
+                </div>
+
+                <div class="options">
+                    <label>
+                        <input type="checkbox" id="rememberme"> Remember Me
+                    </label>
+                    <a href="D:\NATHAN\forgot.html">Forgot Password?</a>
+                </div>
+
+                <button type="submit">LOGIN</button>
+
+                <p id="message"></p>
+
+            </form>
+
+            <p class="signup">
+                Don't have an account?
+                <a href="#">Sign Up</a>
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <script src="myweb.js"></script>
+</body>
+
+</html>

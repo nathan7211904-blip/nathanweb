@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+<!DOCTYPE html>
+<html lang=" en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Medway Hospitals | Kumbakonam</title>
+        <link rel="stylesheet" href="style1.css">
+    </head>
+
+<body>
+
+
+    <script>
+        const menuToggle = document.querySelector("#menuToggle");
+        const navLinks = document.querySelector("#navLinks");
+        const appointmentForm = document.querySelector("#appointmentForm");
+        const appointmentDate = document.querySelector("#appointmentDate");
+        const formMessage = document.querySelector("#formMessage");
+
+        // Mobile navigation menu
+        menuToggle.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+
+            const isOpen = navLinks.classList.contains("active");
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.textContent = isOpen ? "✕" : "☰";
+        });
+
+        // Close the mobile menu after clicking a link
+        navLinks.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", () => {
+                navLinks.classList.remove("active");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.textContent = "☰";
+            });
+        });
+
+        // Set the minimum appointment date to today
+        const today = new Date();
+        const localToday = [
+            today.getFullYear(),
+            String(today.getMonth() + 1).padStart(2, "0"),
+            String(today.getDate()).padStart(2, "0")
+        ].join("-");
+
+        appointmentDate.min = localToday;
+
+        // Appointment form validation
+        appointmentForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+
+            const name = document.querySelector("#patientName").value.trim();
+            const phone = document.querySelector("#patientPhone").value.trim();
+            const department = document.querySelector("#department").value;
+            const date = appointmentDate.value;
+
+            if (name.length < 2) {
+                formMessage.textContent = "Please enter your full name.";
+                formMessage.style.color = "#c62828";
+                return;
+            }
+
+            if (!/^[6-9][0-9]{9}$/.test(phone)) {
+                formMessage.textContent =
+                    "Please enter a valid 10-digit Indian mobile number.";
+                formMessage.style.color = "#c62828";
+                return;
+            }
+
+            if (!department) {
+                formMessage.textContent = "Please select a department.";
+                formMessage.style.color = "#c62828";
+                return;
+            }
+
+            if (!date || date < localToday) {
+                formMessage.textContent =
+                    "Please select today or a future date.";
+                formMessage.style.color = "#c62828";
+                return;
+            }
+
+            formMessage.textContent =
+                "Enquiry validated successfully! This is a demo only. " +
+                "Your appointment has not been booked or sent to the hospital.";
+
+            formMessage.style.color = "#16804a";
+        });
+
+        // Automatically update the footer year
+        document.querySelector("#year").textContent =
+            new Date().getFullYear();
+    </script>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                <span class="logo-icon">✚</span>
+                <span>MEDWAY <small>HOSPITALS</small></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#departments">Departments</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#appointment" class="nav-btn">Book Appointment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO MEDWAY HOSPITALS</p>
+            <h1>Your Health,<br><span>Our Priority.</span></h1>
+            <p>
+                Compassionate care, modern medical facilities,
+                and a patient-first approach for you and your family.
+            </p>
+            <div class="hero-buttons">
+                <a href="#appointment" class="btn">Book Appointment</a>
+                <a href="#services" class="btn btn-outline">Explore Services</a>
+            </div>
+            <div class="hero-features">
+                <div>♡ <span>Patient-Focused Care</span></div>
+                <div>✚ <span>Medical Services</span></div>
+                <div>◷ <span>Emergency Support</span></div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1100&q=85"
+                alt="Modern hospital building">
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services section" id="services">
+        <div class="section-heading">
+            <p class="eyebrow">WHAT WE OFFER</p>
+            <h2>Our Healthcare Services</h2>
+            <p>Healthcare services designed around patient needs.</p>
+        </div>
+
+        <div class="service-grid">
+            <article class="service-card">
+                <div class="service-icon">🚑</div>
+                <h3>Emergency Care</h3>
+                <p>Timely medical attention for urgent healthcare needs.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">🦴</div>
+                <h3>Orthopedics</h3>
+                <p>Care for bones, joints, muscles, and mobility.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">👶</div>
+                <h3>Pediatrics</h3>
+                <p>Healthcare support for infants and children.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">🧠</div>
+                <h3>Neurology</h3>
+                <p>Assessment and treatment of nervous system conditions.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">❤️</div>
+                <h3>Cardiology</h3>
+                <p>Heart health assessment and specialist care.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">🩺</div>
+                <h3>General Medicine</h3>
+                <p>Medical consultations and general health support.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=85"
+                alt="Healthcare professional providing care">
+        </div>
+
+        <div class="about-content">
+            <p class="eyebrow">ABOUT MEDWAY HOSPITALS</p>
+            <h2>Quality Care.<br><span>Every Patient Matters.</span></h2>
+            <p>
+                Welcome to the Medway Hospitals website. Our goal is to help
+                patients and families find healthcare information and contact
+                the hospital conveniently.
+            </p>
+            <p>
+                Explore our service information, learn about departments,
+                and use the appointment enquiry form to request a consultation.
+            </p>
+            <a href="#departments" class="btn">Explore Departments →</a>
+        </div>
+    </section>
+
+    <!-- Departments -->
+    <section class="departments section" id="departments">
+        <div class="section-heading">
+            <p class="eyebrow">SPECIALITIES</p>
+            <h2>Our Departments</h2>
+            <p>Explore healthcare departments and their areas of focus.</p>
+        </div>
+
+        <div class="department-grid">
+            <article class="department-card">
+                <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=600&q=80"
+                    alt="Orthopedic care">
+                <div>
+                    <h3>Orthopedics</h3>
+                    <p>Bone and joint care</p>
+                </div>
+            </article>
+
+            <article class="department-card">
+                <img src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&w=600&q=80"
+                    alt="Pediatric care">
+                <div>
+                    <h3>Pediatrics</h3>
+                    <p>Children's healthcare</p>
+                </div>
+            </article>
+
+            <article class="department-card">
+                <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=600&q=80"
+                    alt="Neurology">
+                <div>
+                    <h3>Neurology</h3>
+                    <p>Nervous system care</p>
+                </div>
+            </article>
+
+            <article class="department-card">
+                <img src="https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?auto=format&fit=crop&w=600&q=80"
+                    alt="Heart health">
+                <div>
+                    <h3>Cardiology</h3>
+                    <p>Heart health</p>
+                </div>
+            </article>
+
+            <article class="department-card">
+                <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80"
+                    alt="Medical consultation">
+                <div>
+                    <h3>General Medicine</h3>
+                    <p>General consultations</p>
+                </div>
+            </article>
+
+            <article class="department-card">
+                <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=600&q=80"
+                    alt="Surgical healthcare">
+                <div>
+                    <h3>General Surgery</h3>
+                    <p>Surgical consultations</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Appointment -->
+    <section class="appointment section" id="appointment">
+        <div class="appointment-info">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2>Request an Appointment</h2>
+            <p>
+                Fill in your details to create an appointment enquiry.
+                The hospital must confirm your appointment separately.
+            </p>
+            <div class="contact-detail">
+                <span>📍</span>
+                <p>
+                    <strong>Our Location</strong><br>
+                    Pillayam Pettai, New Agraharam,<br>
+                    Ammachatram, Tamil Nadu 612103
+                </p>
+            </div>
+            <div class="contact-detail">
+                <span>📞</span>
+                <p><strong>Contact the Hospital</strong><br>
+                    <a href="https://medwayhospitals.com/">Official Website</a>
+                </p>
+            </div>
+        </div>
+
+        <form id="appointmentForm" class="appointment-form">
+            <h3>Appointment Enquiry</h3>
+
+            <label for="patientName">Full Name</label>
+            <input type="text" id="patientName" name="patientName" placeholder="Enter your full name" required>
+
+            <label for="patientPhone">Mobile Number</label>
+            <input type="tel" id="patientPhone" name="patientPhone" placeholder="Enter 10-digit mobile number"
+                pattern="[6-9][0-9]{9}" required>
+
+            <label for="department">Select Department</label>
+            <select id="department" name="department" required>
+                <option value="">Choose a department</option>
+                <option>General Medicine</option>
+                <option>Orthopedics</option>
+                <option>Pediatrics</option>
+                <option>Neurology</option>
+                <option>Cardiology</option>
+                <option>General Surgery</option>
+                <option>Other</option>
+            </select>
+
+            <label for="appointmentDate">Preferred Date</label>
+            <input type="date" id="appointmentDate" name="appointmentDate" required>
+
+            <label for="patientMessage">Additional Message (Optional)</label>
+            <textarea id="patientMessage" name="patientMessage" rows="3" placeholder="Enter your enquiry"></textarea>
+
+            <button type="submit" class="btn submit-btn">
+                Submit Enquiry
+            </button>
+
+            <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+            <small>This demo form does not send or store patient information.</small>
+        </form>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+        <div class="section-heading">
+            <p class="eyebrow">WE ARE HERE TO HELP</p>
+            <h2>Contact & Location</h2>
+            <p>Find the hospital and get in touch.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-card">
+                <span>📍</span>
+                <h3>Hospital Address</h3>
+                <p>Pillayam Pettai, New Agraharam, Ammachatram, Tamil Nadu 612103</p>
+            </div>
+
+            <div class="contact-card">
+                <span>🌐</span>
+                <h3>Official Website</h3>
+                <p><a href="https://medwayhospitals.com/" target="_blank"
+                        rel="noopener noreferrer">medwayhospitals.com</a></p>
+            </div>
+
+            <div class="contact-card">
+                <span>🗺️</span>
+                <h3>Get Directions</h3>
+                <p><a href="https://www.google.com/maps/search/?api=1&query=Medway+Hospitals+Ammachatram+Kumbakonam"
+                        target="_blank" rel="noopener noreferrer">Open Google Maps →</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <a href="#home" class="footer-logo">✚ MEDWAY HOSPITALS</a>
+                <p>Healthcare information for patients and families.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#about">About Us</a>
+                <a href="#services">Services</a>
+                <a href="#departments">Departments</a>
+                <a href="#appointment">Appointment Enquiry</a>
+            </div>
+
+            <div>
+                <h3>Location</h3>
+                <p>Pillayam Pettai, New Agraharam,<br>
+                    Ammachatram, Tamil Nadu 612103</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> Medway Hospitals Website Demo. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+<body>
+
+</body>
+
+</html>

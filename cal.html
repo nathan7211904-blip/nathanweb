@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="number" name="" id="a">
+    <input type="number" name="" id="b">
+    <input type="number" name="" id="c">
+
+    <button onclick="add()">+</button>
+    <button onclick="sub()">-</button>
+    <button onclick="mul()">*</button>
+    <button onclick="div()">/</button>
+
+
+    <script>
+        let a = document.getElementById("a")
+        let b = document.getElementById("b")
+        let c = document.getElementById("c")
+
+        function add() {
+            c.value = Number(a.value) + Number(b.value)
+        }
+        function sub() {
+            c.value = Number(a.value) - Number(b.value)
+        }
+
+        function mul() {
+            c.value = Number(a.value) * Number(b.value) 
+            
+        }
+
+        function div() {
+            c.value = Number(a.value) / Number(b.value)
+        }
+
+
+    </script>
+</body>
+
+</html>

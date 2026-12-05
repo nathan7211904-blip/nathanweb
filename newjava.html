@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=input, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="newjava.css">
+</head>
+
+<body>
+
+
+
+
+    <div class="boc">
+        <input type="text" id="txt" placeholder=""><br>
+
+    </div>
+
+    <p id="res">
+
+    </p>
+
+    <script>
+
+
+        let box = document.getElementById("txt")
+
+        let result = document.getElementById("res");
+
+
+        //input event 
+
+
+        box.addEventListener("input", function () {
+            result.textContent = "" + box.value;
+        });
+
+
+
+        //mouseover event
+
+        box.addEventListener("mouseover",function(){
+            result.textContent="mouseover the text box";
+        });
+        
+        //keydown event
+
+        box.addEventListener("keydown",function(event){
+            result.innerText="key pressed:"+event.key;
+        });
+
+
+
+
+    </script>
+</body>
+
+</html>

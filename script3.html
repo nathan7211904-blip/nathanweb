@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #formsec2 {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <input type="text" name="fname" id="fname">
+    <button onClick="data()">number</button>
+    <br><br>
+    <div id="result">Result show here</div>
+
+    <script>
+
+        function data() {
+
+            let fname = document.getElementById("fname")
+            let res = document.getElementById("result")
+
+            let age = Number(fname.value)
+
+
+            if (age > 18) {
+                res.textContent = "You're Valid to vote here..!"
+                res.style.color = "green";
+            }
+            else {
+                res.textContent = "You're not Valid to vote"
+                res.style.color = "red";
+            }
+
+        }
+
+    </script>
+</body>
+
+</html>

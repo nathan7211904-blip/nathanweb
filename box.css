@@ -1,0 +1,77 @@
+.font{
+    font-size: x-large;
+    font-family:Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.text{
+  font-size: x-large;
+  font-family: Arial, Helvetica, sans-serif;
+  font-style:italic;
+}
+
+
+.box1{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:20px;
+    font-size: x-large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.box1 div{
+    background-color: rgb(31, 109, 109);
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.box2{
+    display: grid;
+    grid-template-columns: repeat(4,5fr);
+       gap: 50px;
+    margin-top:100px;
+    
+    
+}
+
+.box2 div{
+    background-color:blue;
+    border-radius:5px;
+    text-align:center;
+    font-size:xx-large;
+    
+        
+}
+
+
+.box2 .car:hover
+{
+   color: coral;
+   
+}  
+ 
+
+
+ .boxx{
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap: 50px;
+    margin-top: 100px;
+ }
+
+ .colo{
+    border-radius: 10px;
+    background-color: rgb(103, 14, 31);
+    box-shadow: 10px 30px 40px;
+    padding: 20px;
+   
+ }
+
+ . colospan1{
+    grid-column: span 2;
+ }
+
+ . colospan2{
+    grid-row:span 3;
+    
+ }

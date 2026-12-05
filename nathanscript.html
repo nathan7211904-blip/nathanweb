@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            height: 100vh;
+
+        }
+
+        .form1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            top: 250px;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <div class="form1">
+        <input type="text" name="cars" id="cars">
+        <button onclick="data()">button</button>
+        <div id="result">
+        </div>
+    </div>
+
+
+    <script>
+        function data() {
+
+            let car = document.getElementById("cars")
+            let result = document.getElementById("result")
+
+
+            //let cars = Number(car.value)
+            console.log(car.value.toLowerCase())
+            if (car.value == "innova") {
+
+                result.textContent = "answer correct"
+                result.style.color = "green";
+
+
+            }
+
+            else {
+                result.textContent = "wrong answer"
+                result.style.color = "red";
+
+            }
+
+
+
+        }
+
+    </script>
+
+</body>
+
+</html>

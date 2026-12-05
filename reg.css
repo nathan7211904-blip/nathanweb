@@ -1,0 +1,46 @@
+img{
+    margin-left:-10px;
+    margin-top: -10px;
+   
+}
+
+body{
+    height: 2000px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHPTV9Oahtw1DAWasIQAmw3lzQpES3BA1I4oK4k9IqhQ&s=10 );
+    background-repeat: no-repeat;
+    background-size: 100%;
+    
+}
+.box{
+    background-color:rgb(187, 74, 33);
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+    margin-left: 580px;
+    height: 100px;
+    margin-top: 200px;
+    box-shadow: 5px 8px 3px;
+   
+}
+input{
+   
+}
+button{
+    margin-top: 10px;
+    margin-left: 645px;
+}
+
+.home{
+    color: coral;
+    display: flex;
+    gap: 50px;
+    margin-left: 500px;
+    
+}
+#result{
+    color: coral;
+    margin-left: 580px;
+    margin-top: 20px;
+}
+
+

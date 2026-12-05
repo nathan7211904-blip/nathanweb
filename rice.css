@@ -1,0 +1,171 @@
+.types{
+        background-color: rgb(11, 27, 27); 
+        display: flex;
+        color: aqua;
+        gap: 150px;
+        align-items: center;
+       }
+
+
+       .rice{
+        position: absolute;
+        display:none;
+       
+       }
+       
+
+       .one:hover .rice{
+        display: block;
+        position: absolute;
+        background-color:forestgreen;
+        list-style-type: none;
+        left:150px;
+        width:200px;
+        animation:bounce 4s infinite;
+        
+       }
+
+       @keyframes bounce{
+        0%{background-color: cyan;
+          
+        }
+
+        25%{
+          background-color: brown;
+          transform: translateX(100px);
+        }
+
+        50%{
+          background-color: darkgreen;
+        }
+
+        75%{
+          background-color: chartreuse;
+        }
+
+        100%{
+          background-color: blueviolet;
+        }
+
+       }
+
+       .types p:hover{
+        color: darkgreen;
+       }
+
+
+    
+       .rice2{
+         position: absolute;
+        display:none;
+       }
+  
+       .two:hover .rice2{
+        display: block;
+        position: absolute;
+        background-color:forestgreen;
+        list-style-type: none;
+        left:390px;
+        width:150px;
+       }
+       
+
+         .rice3{
+                position: absolute;
+                 display:none;
+         }
+
+
+          .three:hover .rice3{
+        display: block;
+        position: absolute;
+        background-color:forestgreen;
+        list-style-type: none;
+        left:650px;
+        width:100px;
+          }
+
+
+
+          .rice4{
+                position: absolute;
+                 display:none;
+         }
+
+          .four:hover .rice4{
+        display: block;
+        position: absolute;
+        background-color:forestgreen;
+        list-style-type: none;
+        left:900px;
+        width:100px;
+          }
+   
+
+
+          .rice5{
+                position: absolute;
+                 display:none;
+         }
+
+
+          .five:hover .rice5{
+        display: block;
+        position: absolute;
+        background-color:forestgreen;
+        list-style-type: none;
+        left:1100px;
+        width:100px;
+          }
+
+
+         
+
+          .img1{
+            
+            box-shadow: 10px 30px 40px;
+                
+          }             
+                             
+                    .imgrice1{
+                background-color: aqua;
+                height:250px;
+                box-shadow:10px 30px 40px;      
+          }
+
+          .top div{
+                margin-top:50px;
+        
+          }
+
+          .imgrice{
+                background-color: aqua;
+                height:272px;
+                box-shadow:10px 30px 40px;   
+          }
+
+
+
+          .para{
+              float:right; 
+              width: 950px;
+                
+          }
+
+          .last{
+            display: flex;
+            gap:300px;
+            background-color: rgb(6, 49, 49);
+            box-shadow:10px 30px 40px;
+            align-items: center;
+            margin-top: 200px;
+            
+
+          }
+
+
+          
+
+
+
+   

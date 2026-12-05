@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="number.css">
+</head>
+
+<body>
+
+    <input type="text" id="textbox">
+    <div class="number">
+        <button onclick="changing('1')">1</button>
+
+        <button onclick="changing('2')">2</button>
+
+        <button onclick="changing(3)">3</button><br><br>
+
+        <button onclick="changing(4)">4</button>
+
+        <button onclick="changing(5)">5</button>
+
+        <button onclick="changing(6)">6</button><BR><br>
+
+        <button onclick="changing(7)">7</button>
+
+        <button onclick="changing(8)">8</button>
+
+        <button onclick="changing(9)">9</button>
+       
+
+
+        <button class="number10"  onclick="changing(0)">0</button>
+        
+
+
+    </div>
+    <div class="add">
+        <button onclick="changing('+')">+</button>
+        <button onclick="changing('-')">-</button>
+        <button onclick="changing('*')">*</button>
+        <button    onclick="changing('/')">/</button>
+        
+    </div>
+    <div class="same">
+        <button onclick="submit()">=</button>
+    </div>
+
+    <script>
+        textbox = document.getElementById("textbox")
+        function changing(a) {
+            textbox.value += a
+        }
+        function submit() {
+            textbox.value = eval(textbox.value)
+        }
+    </script>
+</body>
+
+</html>

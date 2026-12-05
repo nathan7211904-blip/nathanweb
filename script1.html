@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #formsec2 {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <input type="text" name="fname" id="fname">
+    <button onClick="ishow()">number</button>
+    <br><br>
+    <div id="formsec2">
+        <input type="text" name="" id="" placeholder="Enter you voter id">
+        <input type="text" name="" id="" placeholder="Enter you Aadhar id">
+
+    </div>
+
+    <script>
+
+        function ishow() {
+
+            let fname = document.getElementById("fname")
+            let formsec2 = document.getElementById("formsec2")
+
+            let age = Number(fname.value)
+            if (age > 18) {
+                alert("you are valid to vote")
+                formsec2.style.display = "block";
+            }
+            else {
+                alert("you are not valid")
+                formsec2.style.display = "none";
+            }
+
+        }
+
+    </script>
+</body>
+
+</html>

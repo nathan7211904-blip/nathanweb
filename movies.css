@@ -1,0 +1,88 @@
+.mov{
+    display:flex;
+    gap:5px;
+    flex-wrap: wrap;
+    gap:10px;
+    margin-right:1px;
+    display: none;
+    
+}
+    
+.lan{
+
+     flex-wrap: wrap;
+   width:300px;
+    background-color:crimson;
+   text-align:center;
+   box-shadow:10px 10px 20px;
+   
+}
+
+.lan1{
+     display:flex;
+   flex-wrap: wrap;
+  margin-left:60px;
+}
+
+.lan2{
+    display:flex;
+   flex-wrap: wrap;
+  margin-left:10px;
+
+} 
+
+.man{
+    box-shadow: 10px 10px 30px;
+    border:10px solid blue;
+    
+}
+
+.MOI{
+    
+    border: 10px solid blue;
+    text-align: center;
+    box-shadow:-10px -10px 30px;
+    background-color:gold;
+}
+
+.nan{
+   margin-left:1150px;
+     margin-bottom:20px;
+     margin-top:10px;
+} 
+
+.pos:hover{
+    position:sticky;
+    top:30px;
+    
+    
+      
+ }
+
+ .pos select:hover{
+    background-color:green;
+    
+ }
+
+ body{
+    height:2000px;
+ }
+  
+
+ .pov{
+    position: relative;
+    left:100px;
+ }
+   
+  .SAR{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+  }
+
+.pos:hover .mov{
+    display: flex;
+    
+
+}

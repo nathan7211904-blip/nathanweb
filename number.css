@@ -1,0 +1,40 @@
+
+
+.number{
+    margin-top: 100px;
+    margin-left: 600PX;
+    
+    width: 205px;
+  
+}
+input{
+    background-color: rgb(223, 93, 93);
+    margin-left: 500px;
+    margin-top:300px;
+}
+
+button{
+    font-size: 80px;
+    gap: 20px;
+    color: blue;
+    background-color: burlywood;
+}
+
+.add{
+    
+     gap: 50px;
+     margin-left: 600px; 
+
+}
+
+.same{
+    margin-left: 900PX;
+    margin-top: -250px;
+}
+
+
+.number10{
+  margin-left: 200px;
+  position: relative;
+  top: -215px;
+}
